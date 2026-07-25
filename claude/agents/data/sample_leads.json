@@ -1,0 +1,90 @@
+[
+  {
+    "lead_id": "L-0042",
+    "name": "Marcus Webb",
+    "source": "facebook",
+    "collected_at": "2026-07-20T14:22:00Z",
+    "region": "US",
+    "company": "Brightline Analytics",
+    "role": "Office Manager",
+    "message": "We're moving into a new office in Austin and need a 12-seat conference table plus chairs by September. Do you handle corporate orders?",
+    "contact": "marcus.webb@example.com"
+  },
+  {
+    "lead_id": "L-0043",
+    "name": "Priya Nair",
+    "source": "website_form",
+    "collected_at": "2026-07-20T16:05:00Z",
+    "region": "UK",
+    "company": "The Fern Hotel",
+    "role": "Procurement Lead",
+    "message": "Renovating 40 hotel rooms this autumn. Budget around £85k for beds, side tables, and desks. Can you send a catalogue and trade pricing?",
+    "contact": "p.nair@example.co.uk"
+  },
+  {
+    "lead_id": "L-0044",
+    "name": "Dylan Ross",
+    "source": "x",
+    "collected_at": "2026-07-21T09:10:00Z",
+    "region": "US",
+    "company": null,
+    "role": null,
+    "message": "hey do u sell single bar stools? whats the cheapest one u got",
+    "contact": "@dylanross_tx"
+  },
+  {
+    "lead_id": "L-0045",
+    "name": "Sofia Almeida",
+    "source": "linkedin",
+    "collected_at": "2026-07-21T11:45:00Z",
+    "region": "PT",
+    "company": "Casa Almeida Interiors",
+    "role": "Founder",
+    "message": "Beautiful portfolio! I have clients in Lisbon who would love your dining collections. Do you ship to Portugal?",
+    "contact": "sofia@example.pt"
+  },
+  {
+    "lead_id": "L-0046",
+    "name": "James Okafor",
+    "source": "linkedin",
+    "collected_at": "2026-07-22T08:30:00Z",
+    "region": "US",
+    "company": "Okafor Design Studio",
+    "role": "Interior Designer",
+    "message": "I'm furnishing a 6-bedroom lake house for a client — full custom dining and bedroom sets. Timeline is flexible but budget is healthy. Who do I talk to about trade accounts?",
+    "contact": "james@example.com"
+  },
+  {
+    "lead_id": "L-0047",
+    "name": "Rachel Kim",
+    "source": "facebook",
+    "collected_at": "2026-07-22T13:15:00Z",
+    "region": "CA",
+    "company": null,
+    "role": null,
+    "message": "Hi! Are you hiring? I have 5 years of carpentry experience and would love to join your workshop team.",
+    "contact": "rachel.kim@example.com"
+  },
+  {
+    "lead_id": "L-0048",
+    "name": "Tom Beauchamp",
+    "source": "website_form",
+    "collected_at": "2026-07-23T10:00:00Z",
+    "region": "US",
+    "company": "Beauchamp Logistics",
+    "role": "Sales Director",
+    "message": "We offer discounted freight rates for furniture manufacturers. 15 minutes next week to discuss how we can cut your shipping costs?",
+    "contact": "tom@example.com"
+  },
+  {
+    "lead_id": "L-0049",
+    "name": "Anna Whitfield",
+    "source": "website_form",
+    "collected_at": "2026-07-23T19:40:00Z",
+    "region": "UK",
+    "company": null,
+    "role": null,
+    "message": "Just moved into a new flat and browsing for ideas. Your oak shelving looks lovely. Not buying yet but wanted to say hi and join the newsletter.",
+    "contact": "anna.w@example.co.uk"
+  }
+]

@@ -1,0 +1,29 @@
+# Business qualification criteria — edit freely; no code changes needed.
+business:
+  name: "Example Furniture Co."
+  description: >
+    Mid-to-premium furniture maker serving commercial office fit-outs,
+    hospitality projects, and premium residential customers.
+
+target_segments:
+  - office_fitout        # companies furnishing offices (desks, conference tables, seating)
+  - hospitality          # hotels, restaurants, cafes
+  - residential_premium  # homeowners with larger, custom, or multi-room orders
+
+min_budget_usd: 2000
+
+served_regions: [US, CA, UK]
+
+hot_signals:
+  - explicit_timeline      # "need it by September"
+  - budget_mentioned       # any concrete budget figure
+  - decision_maker         # owner, office manager, procurement, designer with authority
+  - bulk_or_custom_order   # quantities, custom dimensions, project scope
+  - repeat_customer
+
+disqualifiers:
+  - job_seeker             # asking about employment, not furniture
+  - vendor_pitch           # trying to sell us something
+  - outside_region
+  - single_cheap_item      # one low-cost item well below minimum budget
+  - spam_or_bot
